@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+salida/
+salida_v2/
+salida_recuperacion/
+salida_v2_recuperacion/
